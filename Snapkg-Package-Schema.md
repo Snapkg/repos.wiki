@@ -1,1 +1,0 @@
-Defines the schema for a package's index.json file.
