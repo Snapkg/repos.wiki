@@ -1,6 +1,6 @@
 # Repositories
 
-A Snapkg repositoriy is a list of package manifests.
+A Snapkg repositoriy refers to a repository of Snapkg packages.
 
 ## Repository structure
 
