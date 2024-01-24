@@ -33,7 +33,19 @@ HTTPS://GITHUB.COM/ELFIN8ER/SNAPKG/tree/development/repositories/default
 Below is the schema for a repository's manifest (as of vers 0.1):
 
 ```
-
+{
+  "schema": number,
+  "name": string,
+  "version": number,
+  "url": string,
+  "packages": [
+      {
+          "schema": number
+          "name": string
+          ...
+      }
+  ]
+}
 ```
 
 This schema allows one to store their packages in a separate location from the index.json file.
