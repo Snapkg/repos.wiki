@@ -30,7 +30,7 @@ HTTPS://GITHUB.COM/ELFIN8ER/SNAPKG/tree/development/repositories/default
 
 ## Repository Schema
 
-Below is the schema for a repository's schema (as of vers 0.1)
+Below is the schema for a repository's manifest (as of vers 0.1):
 
 ```
 
