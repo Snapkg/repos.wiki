@@ -1,6 +1,6 @@
 # Repositories
 
-In it's most basic form, a repository is just a file named manifest.json.
+In it's most basic form, a repository is just a file named index.json.
 
 ## Repository structure
 
@@ -8,11 +8,11 @@ Below is the directory structure for the default Snapkg repository.
 
 ```
 HTTPS://GITHUB.COM/ELFIN8ER/SNAPKG/tree/development/repositories/default
-│   manifest.json
+│   index.json
 │
 └───packages
     ├───snapkg
-    │   │   manifest.json
+    │   │   index.json
     │   │
     │   └───blocks
     │       └───Snapkg
@@ -20,7 +20,7 @@ HTTPS://GITHUB.COM/ELFIN8ER/SNAPKG/tree/development/repositories/default
     │ ...
 ```
 
-* **./manifest.json**
+* **./index.json**
 
   - The repositoriy's manifest
 
@@ -36,7 +36,7 @@ Below is the schema for a repository's manifest (as of vers 0.1):
 
 ```
 
-This schema allows one to store their packages in a separate location from the manifest.json file.
+This schema allows one to store their packages in a separate location from the index.json file.
 
 
 # Packages
@@ -49,14 +49,14 @@ Below is the directory structure for the Snapkg package.
 
 ```
 ./SNAPKG
-│   manifest.json
+│   index.json
 │
 └───blocks
     └───Snapkg
             blocks.xml
 ```
 
-* **./SNAPKG/manifest.json**
+* **./SNAPKG/index.json**
   
   - The package's manifest
   - Describes the package
