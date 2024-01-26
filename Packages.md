@@ -99,16 +99,12 @@ Below is the schema for a package's manifest (as of vers 0.2)
   issues: string;
   authors: {
     maintainers: {
-      name: string;
-      contact: string;
-      url?: string;
-      username?: string;
+      username_github: string;
+      username_snap: string;
     }[],
     developers?: {
-      name: string;
-      contact: string;
-      url?: string;
-      username?: string;
+      username_github: string;
+      username_snap: string;
     }[]
   };
   sources: {
