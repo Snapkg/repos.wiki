@@ -170,17 +170,17 @@ Below is an example of the sources for Snapkg:
 {
   blocks: [
     {
-      "url": "https://raw.githubusercontent.com/elfin8er/Snapkg/master/packages/snapkg/blocks/Snapkg/blocks.xml",
+      url: "https://raw.githubusercontent.com/elfin8er/Snapkg/master/packages/snapkg/blocks/Snapkg/blocks.xml",
       "provides": [
         {
-          "s": "📦Install from %&apos;install_type&apos; %&apos;URL&apos;",
-          "type": "command",
-          "category": "Snapkg"
+          s: "📦Install from %&apos;install_type&apos; %&apos;URL&apos;",
+          type: "command",
+          category: "Snapkg"
         },
         {
-          "s": "📦List installed",
-          "type": "reporter",
-          "category": "Snapkg"
+          s: "📦List installed",
+          type: "reporter",
+          category: "Snapkg"
         }
         ...
     }
