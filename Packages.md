@@ -44,7 +44,6 @@ Below is the schema for a repository's manifest (as of vers 0.2):
 {
   schema: number;
   name: string;
-  version: number;
   url: string;
   packages: {
     schema: number;
